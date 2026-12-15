@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ANQLE — gaming style, GTA 5 RP та промокод ART159.">
+  <title>ANQLE — Official Promo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home">ANQLE<span>.</span></a>
+      <nav>
+        <a href="#about">Про мене</a>
+        <a href="#promo">Промокод</a>
+        <a href="#community">Спільнота</a>
+      </nav>
+      <a class="nav-cta" href="#promo">Мій промокод <b>↗</b></a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="kicker"><i></i> GTA 5 ROLEPLAY / PERSONAL BRAND</div>
+        <h1>ГРАЙ<br><span>У СВОЄМУ</span><br>СТИЛІ.</h1>
+        <p class="intro">ANQLE — атмосфера, характер і власний шлях у світі GTA 5 RP. Приєднуйся до руху та використовуй мій промокод.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#promo">ЗАБРАТИ ПРОМОКОД <span>↗</span></a>
+          <a class="btn ghost" href="#about">ДІЗНАТИСЯ БІЛЬШЕ</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>ANQLE</strong><small>YOUR RP STYLE</small></div>
+          <div class="meta-line"></div>
+          <div><strong>ART159</strong><small>PROMO CODE</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-frame">
+          <div class="frame-label">OFFICIAL PROMO // 001</div>
+          <img src="anqle-promo.webp" alt="ANQLE gaming promo artwork">
+          <div class="frame-bottom"><span>ANQLE</span><span>GTA ROLEPLAY</span></div>
+        </div>
+        <div class="red-glow"></div>
+        <div class="side-stamp">PLAY<br>HARD<br><b>★</b></div>
+      </div>
+      <div class="hero-bg-word" aria-hidden="true">LOS SANTOS</div>
+    </section>
+
+    <section class="ticker" aria-label="Бренд ANQLE">
+      <div>ANQLE <b>✦</b> GTA 5 RP <b>✦</b> YOUR STORY <b>✦</b> ANQLE <b>✦</b> GTA 5 RP <b>✦</b> YOUR STORY <b>✦</b></div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="section-tag">01 / ABOUT</div>
+      <div class="about-grid">
+        <h2>ЦЕ НЕ ПРОСТО<br><span>ГРА.</span> ЦЕ СТИЛЬ.</h2>
+        <div class="about-text">
+          <p>Ласкаво просимо на сторінку ANQLE. Тут зібрано все в одному місці: мій ігровий стиль, атмосфера GTA 5 RolePlay та промокод для тих, хто хоче долучитися.</p>
+          <p>Обирай власний шлях, створюй свою історію та залишайся собою. Побачимось у Лос-Сантосі.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-section" id="promo">
+      <div class="wrap promo-inner">
+        <div>
+          <div class="section-tag">02 / YOUR BONUS</div>
+          <h2>ТВІЙ КРОК<br>У <span>LOS SANTOS</span></h2>
+          <p>Використовуй промокод ANQLE під час реєстрації, якщо він доступний на обраному сервері.</p>
+        </div>
+        <div class="promo-card">
+          <span class="promo-caption">MY PROMO CODE</span>
+          <strong>ART159</strong>
+          <button class="copy-btn" type="button" onclick="copyPromo()">СКОПІЮВАТИ КОД <span>▣</span></button>
+          <small id="copy-status" aria-live="polite">ANQLE // OFFICIAL</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap community" id="community">
+      <div class="section-tag">03 / COMMUNITY</div>
+      <h2>ПОБАЧИМОСЬ<br><span>У ГРІ.</span></h2>
+      <p>Твоя історія починається з першого кроку. Залишайся на зв’язку та створюй власний стиль у світі RolePlay.</p>
+      <a class="btn primary" href="#home">ПОВЕРНУТИСЯ НАГОРУ ↑</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#home">ANQLE<span>.</span></a>
+      <p>GTA 5 ROLEPLAY • PERSONAL BRAND</p>
+      <small>© 2026 ANQLE. Усі права захищені.</small>
+    </div>
+  </footer>
+
+  <script>
+    function copyPromo() {
+      const code = "ART159";
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(code).then(showCopied).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+      function showCopied() {
+        document.getElementById("copy-status").textContent = "КОД СКОПІЙОВАНО!";
+      }
+      function fallbackCopy() {
+        const field = document.createElement("textarea");
+        field.value = code;
+        document.body.appendChild(field);
+        field.select();
+        try {
+          document.execCommand("copy");
+          showCopied();
+        } catch (e) {
+          document.getElementById("copy-status").textContent = "ВАШ КОД: ART159";
+        }
+        field.remove();
+      }
+    }
+  </script>
+</body>
+</html>
